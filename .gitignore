@@ -1,0 +1,7 @@
+python/.venv/
+rust/target/
+salida/
+muestras/*
+!muestras/README.md
+.ipynb_checkpoints/
+.DS_Store
