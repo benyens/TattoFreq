@@ -4,3 +4,6 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+trazos = { path = "../trazos" }
+eframe = "0.36"
+# Para el diálogo de "Abrir audio": rfd. Para el hash: sha2. Para el micrófono: cpal y hound.
